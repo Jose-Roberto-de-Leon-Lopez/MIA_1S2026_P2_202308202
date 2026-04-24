@@ -1,0 +1,3 @@
+/home/joselopez/Escritorio/proyecto1_archivos/alterno/backend/build/CMakeFiles/cppdisk.dir
+/home/joselopez/Escritorio/proyecto1_archivos/alterno/backend/build/CMakeFiles/edit_cache.dir
+/home/joselopez/Escritorio/proyecto1_archivos/alterno/backend/build/CMakeFiles/rebuild_cache.dir
